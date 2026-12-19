@@ -1,60 +1,125 @@
 <!doctype html>
-<html lang="sv">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Spooky väder</title>
-<meta name="description" content="Två små grå gubbar under en UFO som klär sig och gör något passande efter dagens väder i Sverige.">
 <meta name="theme-color" content="#0d1710">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<!-- seo:start (managed by pages-seo, edit .seo.json instead) -->
+<title>Spooky väder · Two grey men dress for the Swedish weather</title>
+<meta name="description" content="Two little grey men under a UFO who dress and act for the weather in Sweden. Weather data from SMHI.">
+<link rel="canonical" href="https://marcusmedina.github.io/spooky-vader/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Marcus Ackre Medina">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spooky väder">
+<meta property="og:title" content="Spooky väder · Two grey men dress for the Swedish weather">
+<meta property="og:description" content="Two little grey men under a UFO who dress and act for the weather in Sweden. Weather data from SMHI.">
+<meta property="og:url" content="https://marcusmedina.github.io/spooky-vader/">
+<meta property="og:image" content="https://marcusmedina.github.io/spooky-vader/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spooky väder: Two grey men dress for the Swedish weather">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="sv_SE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spooky väder · Two grey men dress for the Swedish weather">
+<meta name="twitter:description" content="Two little grey men under a UFO who dress and act for the weather in Sweden. Weather data from SMHI.">
+<meta name="twitter:image" content="https://marcusmedina.github.io/spooky-vader/og.png">
+<meta name="twitter:image:alt" content="Spooky väder: Two grey men dress for the Swedish weather">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Spooky väder",
+  "description": "Two little grey men under a UFO who dress and act for the weather in Sweden. Weather data from SMHI.",
+  "url": "https://marcusmedina.github.io/spooky-vader/",
+  "image": "https://marcusmedina.github.io/spooky-vader/og.png",
+  "inLanguage": [
+    "en",
+    "sv"
+  ],
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "Marcus Ackre Medina",
+    "url": "https://marcusmedina.github.io/",
+    "sameAs": [
+      "https://github.com/MarcusMedina",
+      "https://ko-fi.com/marcusmedina"
+    ]
+  },
+  "applicationCategory": "EntertainmentApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "SEK"
+  },
+  "keywords": "weather, SMHI, Sweden weather, UFO, väder"
+}
+</script>
+<!-- seo:end -->
 </head>
 <body>
+<!-- seo:noscript -->
+<noscript><div style="max-width:40em;margin:2em auto;padding:0 1em;font:16px/1.5 system-ui,sans-serif"><h1>Spooky väder</h1><p>Two little grey men under a UFO who dress and act for the weather in Sweden. Weather data from SMHI.</p><p>This page needs JavaScript to run. <a href="https://github.com/MarcusMedina/spooky-vader">Source code</a>.</p></div></noscript>
+<!-- /seo:noscript -->
+
 <div class="wrap">
   <header>
     <h1>Spooky väder</h1>
     <div class="place">
-      <label for="city">Plats</label>
+      <label for="city" data-i18n="place">Place</label>
       <select id="city"></select>
-      <button type="button" id="geo">Min plats</button>
-      <button type="button" id="install" hidden>Installera</button>
+      <button type="button" id="geo" data-i18n="myLoc">My location</button>
+      <button type="button" id="install" hidden data-i18n="install">Install</button>
+      <button type="button" id="lang" lang="sv">Svenska</button>
     </div>
   </header>
 
   <main>
     <section class="stage" aria-live="polite">
-      <div class="frame" id="frame" role="button" tabindex="0" aria-label="Scenen. Klicka på en gubbe så springer den iväg och beamas tillbaka efter 15 sekunder."><div id="sky" aria-hidden="true"><svg class="stars" viewBox="0 0 1090 900" preserveAspectRatio="xMidYMid slice" fill="#fff" opacity=".8"><circle cx="70" cy="60" r="2"/><circle cx="190" cy="120" r="1.5"/><circle cx="330" cy="40" r="2"/><circle cx="470" cy="90" r="1.5"/><circle cx="600" cy="50" r="2"/><circle cx="780" cy="70" r="1.5"/><circle cx="900" cy="130" r="2"/><circle cx="1020" cy="60" r="1.5"/><circle cx="130" cy="230" r="1.5"/><circle cx="990" cy="250" r="2"/><circle cx="60" cy="380" r="1.5"/><circle cx="1040" cy="420" r="1.5"/></svg></div><img id="sceneBg" alt="" width="1090" height="900"><div id="moon" hidden></div><div id="clouds"></div><img id="sceneGnd" alt="" width="1090" height="900"><img id="sceneF" data-fig="f" alt="" width="1090" height="900"><img id="sceneM" data-fig="m" alt="" width="1090" height="900"><img id="scene" alt="" width="1090" height="900"></div>
+      <div class="frame" id="frame" role="button" tabindex="0" data-i18n-aria="frame" aria-label="The scene. Click a little man and he runs off, then gets beamed back after 15 seconds."><div id="sky" aria-hidden="true"><svg class="stars" viewBox="0 0 1090 900" preserveAspectRatio="xMidYMid slice" fill="#fff" opacity=".8"><circle cx="70" cy="60" r="2"/><circle cx="190" cy="120" r="1.5"/><circle cx="330" cy="40" r="2"/><circle cx="470" cy="90" r="1.5"/><circle cx="600" cy="50" r="2"/><circle cx="780" cy="70" r="1.5"/><circle cx="900" cy="130" r="2"/><circle cx="1020" cy="60" r="1.5"/><circle cx="130" cy="230" r="1.5"/><circle cx="990" cy="250" r="2"/><circle cx="60" cy="380" r="1.5"/><circle cx="1040" cy="420" r="1.5"/></svg></div><img id="sceneBg" alt="" width="1090" height="900"><div id="moon" hidden></div><div id="clouds"></div><img id="sceneGnd" alt="" width="1090" height="900"><img id="sceneF" data-fig="f" alt="" width="1090" height="900"><img id="sceneM" data-fig="m" alt="" width="1090" height="900"><img id="scene" alt="" width="1090" height="900"></div>
       <div class="caption">
-        <h2 id="act">Laddar vädret…</h2>
+        <h2 id="act">Loading the weather…</h2>
         <p id="line"></p>
         <p class="pills" id="pills"></p>
       </div>
     </section>
 
-    <section aria-label="Kommande timmar">
-      <h3>Kommande dygnet</h3>
-      <div class="timeline" id="timeline" role="group" aria-label="Välj tid"></div>
+    <section data-i18n-aria="hours" aria-label="Coming hours">
+      <h3 data-i18n="next">Next 24 hours</h3>
+      <div class="timeline" id="timeline" role="group" data-i18n-aria="pick" aria-label="Pick a time"></div>
     </section>
 
     <details class="card" id="manual">
-      <summary>Testa eget väder</summary>
+      <summary data-i18n="manual">Try your own weather</summary>
       <div class="manual-grid">
-        <div><div class="lbl"><label for="t">Temperatur</label><output id="tOut"></output></div><input id="t" type="range" min="-25" max="35" step="1" value="0"></div>
-        <div><div class="lbl"><label for="w">Vind</label><output id="wOut"></output></div><input id="w" type="range" min="0" max="25" step="0.5" value="1"></div>
-        <div><div class="lbl" id="pL">Nederbörd</div><div class="seg" id="precip" role="group" aria-labelledby="pL"></div></div>
-        <div><div class="lbl" id="sL">Himmel</div><div class="seg" id="sky" role="group" aria-labelledby="sL"></div></div>
-        <div><div class="lbl" id="dL">Tid på dygnet</div><div class="seg" id="day" role="group" aria-labelledby="dL"></div></div>
+        <div><div class="lbl"><label for="t" data-i18n="temperature">Temperature</label><output id="tOut"></output></div><input id="t" type="range" min="-25" max="35" step="1" value="0"></div>
+        <div><div class="lbl"><label for="w" data-i18n="windLbl">Wind</label><output id="wOut"></output></div><input id="w" type="range" min="0" max="25" step="0.5" value="1"></div>
+        <div><div class="lbl" id="pL" data-i18n="precipLbl">Precipitation</div><div class="seg" id="precip" role="group" aria-labelledby="pL"></div></div>
+        <div><div class="lbl" id="sL" data-i18n="skyLbl">Sky</div><div class="seg" id="sky" role="group" aria-labelledby="sL"></div></div>
+        <div><div class="lbl" id="dL" data-i18n="dayLbl">Time of day</div><div class="seg" id="day" role="group" aria-labelledby="dL"></div></div>
       </div>
     </details>
     <p class="status" id="status" role="status"></p>
   </main>
 
   <footer>
+    <div data-lang="en">
+    <p>Weather data from <a href="https://opendata.smhi.se/">SMHI's open data</a>. Your browser fetches the forecast directly from SMHI. The page has no cookies, no statistics and only saves which place you chose in your own browser. "My location" is used once and sent only as coordinates to SMHI. The place name is looked up in a local list in your browser (data from <a href="https://www.geonames.org/">GeoNames</a>, CC BY 4.0), so no third party gets your position.</p>
+    <p>The app can be installed and then keeps its own files in your browser so that it starts even without a network. Android/Chrome: the "Install" button. iPhone: Share → Add to Home Screen.</p>
+    </div>
+    <div data-lang="sv" lang="sv" hidden>
     <p>Väderdata från <a href="https://opendata.smhi.se/">SMHI:s öppna data</a>. Din webbläsare hämtar prognosen direkt från SMHI. Sidan har inga cookies, ingen statistik och sparar bara vilken plats du valde i din egen webbläsare. "Min plats" används en gång och skickas bara som koordinater till SMHI. Ortsnamnet slås upp i en lokal lista i din webbläsare (data från <a href="https://www.geonames.org/">GeoNames</a>, CC BY 4.0), så ingen tredje part får din position.</p>
     <p>Appen kan installeras och sparar då sina egna filer i din webbläsare så att den startar även utan nät. Android/Chrome: knappen "Installera". iPhone: Dela → Lägg till på hemskärmen.</p>
-    <p><a href="https://ko-fi.com/marcusmedina" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px">☕ Bjud på en kaffe</a></p>
+    </div>
+    <p><a href="https://ko-fi.com/marcusmedina" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px" data-i18n="coffee">☕ Buy me a coffee</a></p>
   </footer>
 </div>
 <script type="module" src="app.mjs"></script>

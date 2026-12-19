@@ -1,6 +1,7 @@
 // Pure and browser-safe: moon phase from the date alone (mean synodic month, accurate to roughly +-half a day).
 const SYNODIC = 29.530588853;
 const NEW_MOON_2000 = Date.UTC(2000, 0, 6, 18, 14); // a known new moon
+export const PHASES_EN = ["New moon", "Waxing crescent", "First quarter", "Waxing gibbous", "Full moon", "Waning gibbous", "Last quarter", "Waning crescent"];
 export const PHASES = ["Nymåne", "Växande skära", "Första kvarteret", "Växande måne", "Fullmåne", "Avtagande måne", "Sista kvarteret", "Avtagande skära"];
 
 /** -> { age (days since new moon), illumination 0..1, waxing, index 0..7, name } */

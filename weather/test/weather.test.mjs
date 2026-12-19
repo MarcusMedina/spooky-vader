@@ -178,3 +178,12 @@ test("place names from the bundled list", () => {
   assert.equal(placeLabel(PLACES, 52.5, 13.4), "Din plats");           // Berlin: nothing near
   assert.equal(placeLabel([], 57, 12), "Din plats");
 });
+
+import { readFileSync as readText } from "node:fs";
+test("every activity and outfit also has English texts, with the same keys as Swedish", () => {
+  const en = JSON.parse(readText(new URL("../texts.en.json", import.meta.url), "utf8"));
+  for (const a of Object.keys(config.activities)) { assert.ok(en.activities[a]?.label, a); assert.ok(en.activities[a]?.line, a); }
+  for (const o of Object.keys(config.outfits)) assert.ok(en.outfits[o], o);
+  assert.ok(en.seasons.xmas);
+  assert.deepEqual(Object.keys(en.activities).sort(), Object.keys(texts.activities).sort());
+});

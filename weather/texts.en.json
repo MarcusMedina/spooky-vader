@@ -1,0 +1,65 @@
+{
+  "outfits": {
+    "rain": "Rain gear",
+    "cold": "Knitwear and a hat",
+    "summer": "Summer clothes",
+    "mild": "Cosy hoodie"
+  },
+  "activities": {
+    "hide-thunder": {
+      "label": "Hiding from the thunder",
+      "line": "It rumbles. Nobody is brave, everyone holds hands."
+    },
+    "stargaze": {
+      "label": "Stargazing",
+      "line": "Night and no rain. The lantern lights up the forest."
+    },
+    "hold-hats": {
+      "label": "Holding on to their hats",
+      "line": "It is windy. The hair gives up first."
+    },
+    "ski": {
+      "label": "Skiing",
+      "line": "Snow and no wind. The skis glide."
+    },
+    "snowball": {
+      "label": "Snowball fight",
+      "line": "A little wind and snow. Someone is going to get hit."
+    },
+    "dance-in-rain": {
+      "label": "Dancing in the rain",
+      "line": "Warm rain is just a shower with music."
+    },
+    "puddle-walk": {
+      "label": "Jumping in puddles",
+      "line": "Rain jacket on. Puddles are free."
+    },
+    "umbrella-sleet": {
+      "label": "Fighting the umbrella",
+      "line": "Sleet. The umbrella is not winning."
+    },
+    "sunbathe": {
+      "label": "Sunbathing",
+      "line": "Sun and no wind. Sunglasses on, towel out."
+    },
+    "tennis": {
+      "label": "Playing tennis",
+      "line": "Pleasantly warm and still. The ball is in the air."
+    },
+    "stroll": {
+      "label": "Going for a walk",
+      "line": "Nothing special weather-wise. Just a walk."
+    },
+    "fog-lantern": {
+      "label": "Walking with a lantern in the fog",
+      "line": "The fog is thick. The lantern finds the way."
+    },
+    "fireworks": {
+      "label": "New Year fireworks",
+      "line": "Happy New Year! The fireworks light up the night sky."
+    }
+  },
+  "seasons": {
+    "xmas": "The Christmas hats are on until Christmas."
+  }
+}

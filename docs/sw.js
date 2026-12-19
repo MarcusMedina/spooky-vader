@@ -1,7 +1,7 @@
 // Offline shell. The cache name is versioned per build (build-site.mjs fills in the two constants below),
 // so every deploy invalidates old caches. SMHI requests are cross-origin and never touched here.
-const VERSION = "spooky-052d52f74f9d";
-const SHELL = ["./","index.html","style.css","app.mjs","scare.mjs","classify.mjs","scene.mjs","smhi.mjs","moon.mjs","clouds.mjs","places.mjs","places.json","rules.json","texts.sv.json","manifest.webmanifest","icons/icon-192.png"];
+const VERSION = "spooky-23515b9a85bc";
+const SHELL = ["./","index.html","style.css","app.mjs","scare.mjs","classify.mjs","scene.mjs","smhi.mjs","moon.mjs","clouds.mjs","places.mjs","places.json","rules.json","texts.sv.json","texts.en.json","manifest.webmanifest","icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

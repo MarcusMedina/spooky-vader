@@ -11,4 +11,5 @@ moody/build-duo.py
 dolls/dist-shop/
 
 # Social share card used by SEO tags
+!site/og.png
 !docs/og.png
