@@ -9,3 +9,6 @@ rules/
 moody/dist/
 moody/build-duo.py
 dolls/dist-shop/
+
+# Social share card used by SEO tags
+!docs/og.png

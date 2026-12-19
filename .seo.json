@@ -1,0 +1,20 @@
+{
+  "name": "Spooky väder",
+  "description": "Två små grå gubbar under en UFO som klär sig och gör något passande efter dagens väder i Sverige.",
+  "tagline": "Två grå gubbar klär sig efter vädret",
+  "languages": [
+    "sv"
+  ],
+  "category": "EntertainmentApplication",
+  "emoji": "🛸",
+  "bg": "#0D1710",
+  "fg": "#D9F2DE",
+  "keywords": [
+    "väder",
+    "SMHI",
+    "väderprognos",
+    "UFO"
+  ],
+  "serve_dir": "docs",
+  "url": "https://marcusmedina.github.io/spooky-vader/"
+}
